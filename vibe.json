@@ -1,0 +1,22 @@
+{
+  "name": "1942",
+  "slug": "pacific-1942",
+  "packageName": "com.tinkercraft.pacific1942",
+  "version": "1.0.0",
+  "category": "games",
+  "price": "1.99",
+  "icon": "\u2708\ufe0f",
+  "iconImage": "icon.png",
+  "description": "Top-down vertical scrolling Pacific arcade shooter. Pilot a P-38 Lightning through enemy formations, loop-the-loops, and massive bombers. Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "pacific-1942.apk",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ],
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee"
+}
